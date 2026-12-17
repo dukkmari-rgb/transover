@@ -5,6 +5,13 @@ captures the screen, reads the text on it, translates it on-device, and draws th
 translation right back over the original lines. It works in any app, including X, where
 you would otherwise copy a post, leave the app, and paste it into a translator.
 
+## Download
+
+Latest release: <https://github.com/dukkmari-rgb/transover/releases/tag/v1.0.0>
+
+- **APK:** <https://github.com/dukkmari-rgb/transover/releases/download/v1.0.0/transover-1.0.0-release.apk> — 30,862,246 bytes, SHA-256 `06ec9c3387171e92ea7423c0bcf94b0db85e5a17a90755ffa050b8e8e4a0f26f`
+- **Source + keystore:** <https://github.com/dukkmari-rgb/transover/releases/download/v1.0.0/transover-1.0.0-source.zip> — 98,571 bytes
+
 ## Controls
 
 - **Tap the bubble** — read the screen once and overlay the translation.
